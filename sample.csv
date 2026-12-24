@@ -1,0 +1,16 @@
+customer_name,subject,body
+Jordan Lee,Double charge on monthly invoice,"Hi there, my bill for this month shows I was charged twice on a single transaction. Could I get a refund?"
+Sam Patel,Password reset link expired,I requested a password reset 20 minutes ago and the link already says expired. How do I get back into my account?
+Maya Lin,Switching from monthly to annual plan,Thinking about moving to the annual plan next billing cycle. Does switching change my current workspace settings?
+Devon Brooks,Exporting CSV reports,Where can I export last month's ticket activity as a CSV file for our team review?
+Hannah Kim,Two-factor authentication setup,Can I use an authenticator app instead of SMS codes for two-factor login on my account?
+  Carlos Mendez  ,  Urgent: API key & webhook setup  ,"  We rotated our API key this morning and our webhook stopped firing. Also, can we view request logs for the last 24 hours?  "
+Priya Nair,Updating company billing name,We recently rebranded our company. How do I update the legal business name shown on future receipts?
+  Chloe Bennett  ,Adding a second team member,I tried inviting a colleague to the workspace and didn't see the invite option in settings. Is that included on my tier?
+Liam O'Connor,"Billing, login, and data export questions",1) Why did my card get billed yesterday? 2) Why did I get logged out on mobile? 3) How do I download a copy of my account data?
+Zoe Takahashi,Timezone display on dashboard,All timestamps in the dashboard show UTC instead of my local time. Is there a user preference to change the display timezone?
+Noah Al-Mansoor,Downgrading seats before renewal,We have 5 seats right now and only need 3 starting next month. How does seat reduction work at renewal?
+Elena Rostova,Attachment upload size limit,What is the maximum file size for attachments on a ticket and which file types are supported?
+Tariq Hassan,Charged twice after error message (unacceptable!),"Your checkout threw a 500 error, so I tried again, and now I see two pending charges! This is completely unacceptable! I EXPECT THIS TO BE FIXED TODAY!"
+Rachel Greenwald,Account locked out right before a demo,I am locked out of my account 30 minutes before an important client demo and the reset email hasn't arrived! This is simply ridiculous. I need access immediately or I will sue your company to the ground.
+Victor Chen,Third straight outage in two weeks,"This is the third time this service has gone down in two weeks, and it's hurting our support queue. Why did this happen and what steps are you taking so it stops happening?"
