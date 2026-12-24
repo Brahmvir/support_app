@@ -1,3 +1,5 @@
+
+
 # Support Ticket Assistant
 
 A Streamlit app for generating and reviewing replies to support tickets created via the Claude API
@@ -44,4 +46,5 @@ Run the test suite:
 ```bash
 python3 -m pytest 
 ```
+[![Watch the video](https://img.youtube.com/vi/I_0BQfhlsik/maxresdefault.jpg)](https://youtu.be/I_0BQfhlsik)
 
