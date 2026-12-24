@@ -46,5 +46,5 @@ Run the test suite:
 ```bash
 python3 -m pytest 
 ```
-[![Demo](https://img.youtube.com/vi/I_0BQfhlsik/hqdefault.jpg)](https://youtu.be/I_0BQfhlsik)
+[![Demo Video](https://img.youtube.com/vi/I_0BQfhlsik/hqdefault.jpg)](https://youtu.be/I_0BQfhlsik)
 
