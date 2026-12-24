@@ -45,6 +45,10 @@ Run the test suite:
 
 ```bash
 python3 -m pytest 
+
+
 ```
-[![Demo Video](https://youtu.be/I_0BQfhlsik)
+## Demo
+
+[Video Demo](https://youtu.be/I_0BQfhlsik)
 
